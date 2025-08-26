@@ -46,7 +46,7 @@ if __name__ == "__main__":
     opcao = input("Baixar apenas o áudio? (s/n): ").strip().lower()
     apenas_audio = (opcao == "s")
 
-    pasta = input("Nome da pasta de destino (padrão = downloads): ").strip()
+    pasta = input("Nome da pasta de destino (padrão = downtube/downloads): ").strip()
     if not pasta:
         pasta = "downloads"
 
